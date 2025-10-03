@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BookNest — Online Library Shelf</title>
+<meta name="description" content="BookNest — elegant bookshelf UI with categories, current reads, and recommended list." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap" role="application" aria-label="BookNest online library">
+    <!-- Sidebar -->
+    <nav class="sidebar" aria-label="Primary">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">BN</div>
+        <div>
+          <h1>BookNest</h1>
+          <div style="font-size:12px;color:var(--muted)">Your personal shelf</div>
+        </div>
+      </div>
+
+      <ul class="nav-list" role="menubar" aria-label="Categories">
+        <li><a href="#" role="menuitem" aria-current="true">Fiction <span class="count">142</span></a></li>
+        <li><a href="#" role="menuitem">Non-Fiction <span class="count">95</span></a></li>
+        <li><a href="#" role="menuitem">Self-Help <span class="count">44</span></a></li>
+        <li><a href="#" role="menuitem">Tech <span class="count">62</span></a></li>
+        <li><a href="#" role="menuitem">History <span class="count">38</span></a></li>
+      </ul>
+
+      <footer>
+        <div style="margin-top:12px">Tip: Use <kbd>Tab</kbd> to explore books and popups.</div>
+      </footer>
+    </nav>
+
+    <!-- Main content -->
+    <main class="content">
+      <header class="toprow" aria-hidden="false">
+        <div>
+          <h2 style="margin:0;color:var(--deep-teal)">Discover your next read</h2>
+          <div style="font-size:13px;color:var(--muted)">Curated picks & current library</div>
+        </div>
+        <div class="actions" role="group" aria-label="User actions">
+          <button class="lang" aria-label="Change language">EN ▾</button>
+          <button class="signin" onclick="alert('Sign-in flow placeholder')" aria-label="Sign in">Sign in</button>
+        </div>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="welcome">
+          <h2 id="hero-title">Welcome back — keep going</h2>
+          <p>Here's where you left off. Smart suggestions based on your shelf.</p>
+
+          <div class="current-reads" aria-label="Current reading list">
+            <div class="book-mini" tabindex="0">
+              <img src="https://picsum.photos/seed/book1/200/300" alt="Cover: The Ember Code">
+              <div class="read-meta"><strong>The Ember Code</strong><br><span style="color:var(--muted)">p. 128 / 352</span></div>
+            </div>
+            <div class="book-mini" tabindex="0">
+              <img src="https://picsum.photos/seed/book2/200/300" alt="Cover: Deep Work">
+              <div class="read-meta"><strong>Deep Work</strong><br><span style="color:var(--muted)">p. 5 / 304</span></div>
+            </div>
+            <div class="book-mini" tabindex="0">
+              <img src="https://picsum.photos/seed/book3/200/300" alt="Cover: Atlas of Time">
+              <div class="read-meta"><strong>Atlas of Time</strong><br><span style="color:var(--muted)">p. 212 / 432</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="width:220px;text-align:center">
+          <img src="https://picsum.photos/seed/hero/260/260" alt="Illustration of books on a shelf" style="width:100%;border-radius:10px;box-shadow:0 10px 30px rgba(2,12,20,0.06)">
+        </div>
+      </section>
+
+      <!-- Shelf -->
+      <section class="shelf" aria-label="Bookshelf">
+        <h3>Bookshelf</h3>
+        <div class="books-grid" role="list">
+          <!-- Repeat 10 books (example) -->
+          <!-- Book 1 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t1 a1">
+            <div class="cover" aria-hidden="true">
+              <img src="https://picsum.photos/seed/b1/300/400" alt="Book cover for The Ember Code">
+            </div>
+            <div class="meta">
+              <div class="title" id="t1">The Ember Code</div>
+              <div class="author" id="a1">by S. Archer</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag" aria-label="Genre">Fiction</span>
+                <div class="rating-row" aria-hidden="false">
+                  <span class="stars" aria-hidden="true">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span>
+                  </span>
+                  <span class="rating-value">4.8</span>
+                </div>
+              </div>
+            </div>
+            <div class="popup" role="dialog" aria-label="Rating and review for The Ember Code">
+              <h4>Readers say</h4>
+              <p>"Fast-paced, vivid worldbuilding and a tight emotional core."</p>
+              <div style="margin-top:8px;font-size:12px;color:var(--muted)">45 reviews · Recommended</div>
+            </div>
+          </article>
+
+          <!-- Book 2 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t2 a2">
+            <div class="cover"><img src="https://picsum.photos/seed/b2/300/400" alt="Book cover for Deep Work"></div>
+            <div class="meta">
+              <div class="title" id="t2">Deep Work</div>
+              <div class="author" id="a2">by C. Newport</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Self-Help</span>
+                <div class="rating-row">
+                  <span class="stars" aria-hidden="true">
+                    <span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span>
+                  </span>
+                  <span class="rating-value">4.6</span>
+                </div>
+              </div>
+            </div>
+            <div class="popup">
+              <h4>Quick note</h4>
+              <p>Practical strategies for focus and productivity. Great for knowledge workers.</p>
+            </div>
+          </article>
+
+          <!-- Book 3 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t3 a3">
+            <div class="cover"><img src="https://picsum.photos/seed/b3/300/400" alt="Book cover for Atlas of Time"></div>
+            <div class="meta">
+              <div class="title" id="t3">Atlas of Time</div>
+              <div class="author" id="a3">by N. Hart</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">History</span>
+                <div class="rating-row">
+                  <span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span>
+                  <span class="rating-value">4.7</span>
+                </div>
+              </div>
+            </div>
+            <div class="popup">
+              <h4>Highlights</h4>
+              <p>Beautiful maps and essays — a slow, immersive read.</p>
+            </div>
+          </article>
+
+          <!-- Book 4 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t4 a4">
+            <div class="cover"><img src="https://picsum.photos/seed/b4/300/400" alt="Book cover for Algorithms Unlocked"></div>
+            <div class="meta">
+              <div class="title" id="t4">Algorithms Unlocked</div>
+              <div class="author" id="a4">by T. Cormen</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Tech</span>
+                <div class="rating-row">
+                  <span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span>
+                  <span class="rating-value">4.5</span>
+                </div>
+              </div>
+            </div>
+            <div class="popup">
+              <h4>Overview</h4>
+              <p>Clear introductions to core algorithms — friendly for new grads.</p>
+            </div>
+          </article>
+
+          <!-- Book 5 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t5 a5">
+            <div class="cover"><img src="https://picsum.photos/seed/b5/300/400" alt="Book cover for Quiet Mind"></div>
+            <div class="meta">
+              <div class="title" id="t5">Quiet Mind</div>
+              <div class="author" id="a5">by A. Lin</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Self-Help</span>
+                <div class="rating-row"><span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span><span class="rating-value">4.2</span></div>
+              </div>
+            </div>
+            <div class="popup"><h4>Reader note</h4><p>Calming exercises and short practices for daily life.</p></div>
+          </article>
+
+          <!-- Book 6 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t6 a6">
+            <div class="cover"><img src="https://picsum.photos/seed/b6/300/400" alt="Book cover for The Last Colony"></div>
+            <div class="meta">
+              <div class="title" id="t6">The Last Colony</div>
+              <div class="author" id="a6">by M. Reed</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Fiction</span>
+                <div class="rating-row"><span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span><span class="rating-value">4.1</span></div>
+              </div>
+            </div>
+            <div class="popup"><h4>Synopsis</h4><p>Sci-fi adventure with moral stakes and crisp pacing.</p></div>
+          </article>
+
+          <!-- Book 7 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t7 a7">
+            <div class="cover"><img src="https://picsum.photos/seed/b7/300/400" alt="Book cover for A History of Ideas"></div>
+            <div class="meta">
+              <div class="title" id="t7">A History of Ideas</div>
+              <div class="author" id="a7">by R. Kumar</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Non-Fiction</span>
+                <div class="rating-row"><span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span><span class="rating-value">4.4</span></div>
+              </div>
+            </div>
+            <div class="popup"><h4>What readers like</h4><p>Smart essays connecting old thoughts to modern life.</p></div>
+          </article>
+
+          <!-- Book 8 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t8 a8">
+            <div class="cover"><img src="https://picsum.photos/seed/b8/300/400" alt="Book cover for Start With Why"></div>
+            <div class="meta">
+              <div class="title" id="t8">Start With Why</div>
+              <div class="author" id="a8">by S. Sinek</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Self-Help</span>
+                <div class="rating-row"><span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span><span class="rating-value">4.0</span></div>
+              </div>
+            </div>
+            <div class="popup"><h4>Impact</h4><p>Leadership primer — great for teams.</p></div>
+          </article>
+
+          <!-- Book 9 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t9 a9">
+            <div class="cover"><img src="https://picsum.photos/seed/b9/300/400" alt="Book cover for Patterns of Enterprise"></div>
+            <div class="meta">
+              <div class="title" id="t9">Patterns of Enterprise</div>
+              <div class="author" id="a9">by L. Berry</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">Tech</span>
+                <div class="rating-row"><span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span><span class="rating-value">4.3</span></div>
+              </div>
+            </div>
+            <div class="popup"><h4>Use-case</h4><p>Architectural patterns and clear diagrams for teams.</p></div>
+          </article>
+
+          <!-- Book 10 -->
+          <article class="book" role="listitem" tabindex="0" aria-labelledby="t10 a10">
+            <div class="cover"><img src="https://picsum.photos/seed/b10/300/400" alt="Book cover for The Silk Roads"></div>
+            <div class="meta">
+              <div class="title" id="t10">The Silk Roads</div>
+              <div class="author" id="a10">by P. Frankopan</div>
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <span class="tag">History</span>
+                <div class="rating-row"><span class="stars"><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span><span class="star"></span></span><span class="rating-value">4.4</span></div>
+              </div>
+            </div>
+            <div class="popup"><h4>Fast fact</h4><p>A broad re-telling of global history seen through trade.</p></div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Recommended -->
+      <section class="recom" aria-label="Recommended reads">
+        <h4>Recommended reads</h4>
+        <div class="recom-list" tabindex="0" aria-label="Horizontal recommended books">
+          <div class="recom-card" role="article">
+            <img src="https://picsum.photos/seed/r1/300/420" alt="Cover: Quiet Ocean">
+            <div class="rmeta"><strong>Quiet Ocean</strong><br><span style="color:var(--muted)">M. Stone</span></div>
+          </div>
+          <div class="recom-card" role="article">
+            <img src="https://picsum.photos/seed/r2/300/420" alt="Cover: Code Patterns">
+            <div class="rmeta"><strong>Code Patterns</strong><br><span style="color:var(--muted)">L. Zhao</span></div>
+          </div>
+          <div class="recom-card" role="article">
+            <img src="https://picsum.photos/seed/r3/300/420" alt="Cover: Wanderer">
+            <div class="rmeta"><strong>Wanderer</strong><br><span style="color:var(--muted)">A. Park</span></div>
+          </div>
+          <div class="recom-card" role="article">
+            <img src="https://picsum.photos/seed/r4/300/420" alt="Cover: Mindful Bytes">
+            <div class="rmeta"><strong>Mindful Bytes</strong><br><span style="color:var(--muted)">S. Iyer</span></div>
+          </div>
+          <div class="recom-card" role="article">
+            <img src="https://picsum.photos/seed/r5/300/420" alt="Cover: Threads">
+            <div class="rmeta"><strong>Threads</strong><br><span style="color:var(--muted)">D. Collins</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+<script>
+  // Minimal JS for keyboard accessibility: allow H to focus recommended list and left/right arrows to scroll
+  (function(){
+    const recom = document.querySelector('.recom-list');
+    if(!recom) return;
+    recom.addEventListener('keydown', (e)=>{
+      if(e.key === 'ArrowRight') { recom.scrollBy({left:160, behavior:'smooth'}); e.preventDefault(); }
+      if(e.key === 'ArrowLeft') { recom.scrollBy({left:-160, behavior:'smooth'}); e.preventDefault(); }
+    });
+
+    // Allow press 'r' to focus recommended (convenience)
+    document.addEventListener('keydown', (e) => {
+      if(e.key.toLowerCase() === 'r' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+        recom.focus();
+      }
+    });
+  })();
+</script>
+</body>
+</html>
